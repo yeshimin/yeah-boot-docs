@@ -25,7 +25,7 @@ YeahBoot 提供认证、权限、审计、限流、日志脱敏、文件存储�
 ::: warning URL Token
 框架为兼容图片预览、下载或对象存储跳转等场景保留 URL Token 支持，但长期 JWT 出现在 URL 可能进入浏览器历史、代理日志和 Referer。
 
-生产 Profile 默认通过 `auth.token.allow-query-token=false` 关闭 URL Token。高安全场景应使用短时、一次性、绑定用途的 ticket，不应将长期 JWT 用于普通 API 的 URL 参数。
+生产 Profile 默认通过 `auth.token.support-query-token=false` 关闭 URL Token。高安全场景应使用短时、一次性、绑定用途的 ticket，不应将长期 JWT 用于普通 API 的 URL 参数。
 :::
 
 ## 加密报文与防重放
