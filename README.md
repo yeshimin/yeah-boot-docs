@@ -26,3 +26,7 @@ npm run preview
 - 导航和 SEO 配置位于 `docs/.vitepress/config.mts`。
 - 样式位于 `docs/.vitepress/theme/custom.css`。
 - 文档中的账号、密码、Token、密钥和连接地址只能使用示例占位值。
+
+## License
+
+[Apache License 2.0](./LICENSE)
