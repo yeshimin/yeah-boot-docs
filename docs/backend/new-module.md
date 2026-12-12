@@ -7,6 +7,8 @@ description: 在 YeahBoot 后端新增实体、DTO、Repo、Service、Controller
 
 以下流程适用于新增一个管理端业务实体。示例使用 `Example`，请替换为真实业务名称。
 
+表结构确定后，可以先用[代码生成](/backend/code-generation)生成后端 CRUD 和前端页面骨架，再按本文补充业务逻辑、权限和文档。
+
 ## 二次开发与升级边界
 
 YeahBoot 的 `yeah-framework`、`yeah-biz-common` 和内置 `yeah-upms`、`yeah-basic`、`yeah-public` 模块应视为上游基线。除可回馈的通用缺陷修复外，不要将具体项目业务直接写入这些模块。

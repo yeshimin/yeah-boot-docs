@@ -104,7 +104,7 @@ yeah-boot:
 
 | 参数键                                             | 类型   |  默认值 | 作用               |
 | -------------------------------------------------- | ------ | ------: | ------------------ |
-| `admin.auth.login.captcha-enabled`                 | 布尔   |  `true` | 管理后台图形验证码 |
+| `admin.auth.login.captcha-enabled`                 | 布尔   |  `true` | 管理后台图形验证码（一次性） |
 | `admin.auth.login.failure-window-seconds`          | 长整数 |   `600` | 登录失败统计窗口   |
 | `admin.auth.login.failure-count`                   | 长整数 |     `5` | 最大失败次数       |
 | `admin.auth.login.lock-seconds`                    | 长整数 |   `600` | 临时锁定时长       |
@@ -119,6 +119,8 @@ yeah-boot:
 | `admin.import-export.sys-user-excel.max-error-messages`      | 整数   | `20` | 导入错误展示数量 |
 
 参数缺失、禁用或格式错误时使用代码枚举中的默认值。数据变更后会刷新缓存，也可以在系统参数页面手动重新加载。
+
+管理后台登录验证码保存在 Redis 30 秒，校验时原子读取并删除，成功或失败都会失效。
 
 `admin.layout.navigation-mode` 必须启用并允许公开访问，只接受 `side` 或 `top`。管理后台在进入主页面前读取该参数并写入浏览器缓存；刷新页面时重新读取，接口临时不可用时使用上次缓存。
 

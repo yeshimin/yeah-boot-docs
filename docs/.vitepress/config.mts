@@ -109,6 +109,7 @@ export default defineConfig({
           { text: "限流", link: "/backend/rate-limit" },
           { text: "报文加密与幂等", link: "/security/application-security-baseline" },
           { text: "Excel 导入导出", link: "/backend/excel" },
+          { text: "代码生成", link: "/backend/code-generation" },
           { text: "新增业务模块", link: "/backend/new-module" },
         ],
       },
